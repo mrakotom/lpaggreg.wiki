@@ -2,6 +2,9 @@
 
 Dans _Project explorer_, clique-droit sur _lpaggreg_ puis aller dans _Properties_. 
 
+![](https://cloud.githubusercontent.com/assets/12256649/8328664/ec1a263c-1a72-11e5-9811-d129926a316d.png)
+
+
 Dans _C/C++ Build_, cliquer sur _Manage Configurations…_.
 
 Dans la nouvelle fenêtre, cliquer sur le bouton _New…_ .
