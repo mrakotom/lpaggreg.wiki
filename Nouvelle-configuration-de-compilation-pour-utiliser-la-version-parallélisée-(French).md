@@ -44,6 +44,7 @@ Ajout des lignes :
     LIB=lib${OBJ}.so
 
 pour pouvoir lancer l'installation à partir du terminal dans le répertoire avec la commande :
+
      cd lpaggreg
      sudo make install-openmp
 
