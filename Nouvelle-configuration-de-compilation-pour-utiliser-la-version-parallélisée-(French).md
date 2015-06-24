@@ -45,8 +45,8 @@ Ajout des lignes :
 
 pour pouvoir lancer l'installation à partir du terminal dans le répertoire avec la commande :
 
-     cd lpaggreg
-     sudo make install-openmp
+    cd lpaggreg
+    sudo make install-openmp
 
 
 
