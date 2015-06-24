@@ -19,11 +19,11 @@ Dans _Project explorer_, clique-droit sur _lpaggreg_ et cliquer sur _Build Proje
 On modifie ensuite le makefile se trouvant le répertoire _lpaggreg_.
 Ajout des lignes :
 
-openmp:
-	(cd openmp; make)
-
-install-openmp: openmp
-	./install.sh openmp "${LIB}" "${INCLUDE}" ldconfig
+>    openmp:
+>    	(cd openmp; make)
+>    
+>    install-openmp: openmp
+>    	./install.sh openmp "${LIB}" "${INCLUDE}" ldconfig
 
 A la suite des autres configurations.
 
@@ -31,21 +31,21 @@ Dans _.PHONY_, ajout des règles **openmp** et **install-openmp**.
 
 Dans la cible _clean_, ajout de la ligne :
 
-(cd openmp; rm *.so*; make clean)
+>    (cd openmp; rm *.so*; make clean)
 
 ## Mise à jour de l'installation
 
 On modifie ensuite le fichier d'installation _install.sh_ se trouvant le répertoire _lpaggreg_.
 Ajout des lignes :
 
-elif [[ "$1" =~ "openmp" ]] 
-then 
-OBJ=openmplpaggreg 
-LIB=lib${OBJ}.so
+>    elif [[ "$1" =~ "openmp" ]] 
+>    then 
+>    OBJ=openmplpaggreg 
+>    LIB=lib${OBJ}.so
 
 pour pouvoir lancer l'installation à partir du terminal dans le répertoire avec la commande :
-cd lpaggreg
-sudo make install-openmp
+>    cd lpaggreg
+>    sudo make install-openmp
 
 
 
